@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', 'GT-MKRCK4SD', {
+        allow_ad_personalization_signals: false,
+        allow_google_signals: false,
+      });
+      if (location.hostname === 'empiricalprecision.com' || location.hostname === 'www.empiricalprecision.com') {
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=GT-MKRCK4SD';
+        document.head.appendChild(s);
+      }
+    </script>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#25282c" />
+    <title>Custom Components and Local Overrides | Empirical Precision</title>
+    <meta name="description" content="Create local custom wildcat cartridges, fire-formed brass H2O capacities, and custom bullet drag curves alongside the synced master catalog." />
+    <link rel="canonical" href="https://empiricalprecision.com/components/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Empirical Precision" />
+    <meta property="og:title" content="Custom Components and Local Overrides | Empirical Precision" />
+    <meta property="og:description" content="Create local custom wildcat cartridges, fire-formed brass H2O capacities, and custom bullet drag curves alongside the synced master catalog." />
+    <meta property="og:url" content="https://empiricalprecision.com/components/" />
+    <meta property="og:image" content="https://empiricalprecision.com/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="628" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <style>
+      #ep-about {
+        background: #16181c;
+        color: #d4d5d6;
+        border-top: 1px solid #3e4045;
+        font: 15px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        padding: 36px 24px 64px;
+      }
+      #ep-about .ep-about-inner {
+        max-width: 1280px;
+        margin: 0 auto;
+        background: #25282c;
+        border: 1px solid #3e4045;
+        border-left: 3px solid #3893b8;
+        border-radius: 6px;
+        padding: 28px 28px 32px;
+      }
+      #ep-about .ep-about-head {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        margin-bottom: 10px;
+      }
+      #ep-about h2 {
+        margin: 0;
+        color: #f4f4f5;
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      #ep-about h3 {
+        margin: 1.5rem 0 0.5rem;
+        color: #58b0d1;
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+      }
+      #ep-about ul {
+        margin: 0;
+        padding-left: 1.25rem;
+        list-style: disc;
+      }
+      #ep-about li {
+        margin: 0.35rem 0;
+      }
+      #ep-about a {
+        color: #58b0d1;
+        text-decoration: underline;
+        text-underline-offset: 2px;
+      }
+      #ep-about a:hover {
+        color: #8ecae1;
+      }
+      #ep-about a:focus-visible {
+        outline: 2px solid #58b0d1;
+        outline-offset: 2px;
+      }
+      #ep-about .ep-about-start {
+        margin-top: 1.5rem;
+        padding-top: 1rem;
+        border-top: 1px solid #3e4045;
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-ynwUI1mR.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-CbXtAM7H.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-Cu60K-RC.js">
+    <link rel="modulepreload" crossorigin href="/assets/heuriskoWorkspace-DrkggQvk.js">
+    <link rel="modulepreload" crossorigin href="/assets/describe-f915ftIR.js">
+    <link rel="modulepreload" crossorigin href="/assets/apiConfig-BdmhCh4l.js">
+    <link rel="modulepreload" crossorigin href="/assets/database-DIF9ajdn.js">
+    <link rel="modulepreload" crossorigin href="/assets/toolIcons-C_KXrdlK.js">
+    <link rel="modulepreload" crossorigin href="/assets/CatalogContext-CrzFDnTp.js">
+    <link rel="modulepreload" crossorigin href="/assets/lands-CjAFVsHs.js">
+    <link rel="modulepreload" crossorigin href="/assets/sessionDisplay-B8rj-E7j.js">
+    <link rel="modulepreload" crossorigin href="/assets/labels-8JgvdGFG.js">
+    <link rel="modulepreload" crossorigin href="/assets/analytics-hEMQlPM6.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CE1HNmLG.css">
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <section id="ep-about" hidden aria-labelledby="ep-about-title">
+      <div class="ep-about-inner">
+        <header class="ep-about-head">
+          <img src="/favicon.svg" alt="Empirical Precision logo" width="56" height="56" />
+          <h2 id="ep-about-title">Empirical Precision</h2>
+        </header>
+
+        <p>Free, open-source ballistics and handloading workbench. Works offline.</p>
+
+        <h3>Tools</h3>
+        <ul>
+          <li><a href="/heurisko/?tab=varytita">Ballistics calculator &amp; DOPE cards</a></li>
+          <li><a href="/heurisko/?tab=strovilos">Bullet stability</a></li>
+          <li><a href="/heurisko/?tab=kyvos">Monte Carlo dispersion</a></li>
+          <li><a href="/heurisko/?tab=anaflexi">Internal ballistics</a></li>
+          <li><a href="/sessions/?tab=chronos">Chronograph analysis</a></li>
+          <li><a href="/analysis/">Shot group analysis</a></li>
+          <li><a href="/sessions/?tab=marking">Target marking</a></li>
+          <li><a href="/targets/?tab=targets">Printable targets</a> and <a href="/targets/?tab=sight-in">sight-in grids</a></li>
+          <li><a href="/sessions/">Range sessions</a></li>
+          <li><a href="/load-data/">Components &amp; published load data</a></li>
+          <li><a href="/published-loads/">Published Loads</a></li>
+          <li><a href="/burn-chart/">Powder burn chart &amp; optimizer</a></li>
+        </ul>
+
+        <h3>Books</h3>
+        <ul>
+          <li><a href="/books/">All Books</a></li>
+          <li><a href="/books/handloading-handbook/">The Handloading Handbook</a></li>
+          <li><a href="/books/precision-rifle-handbook/">The Precision Rifle Handbook</a></li>
+          <li><a href="/books/smokeless-propellants-treatise/">A Treatise on Smokeless Rifle Propellants</a></li>
+          <li><a href="/books/centerfire-cartridges-treatise/">A Treatise on Centerfire Rifle Cartridges</a></li>
+          <li><a href="/books/rifle-bullets-treatise/">A Treatise on Rifle Bullets</a></li>
+          <li><a href="/books/comparative-rifle-load-reference/">Comparative Rifle Load Reference</a></li>
+        </ul>
+
+        <h3>Beta Tools</h3>
+        <ul>
+          <li><a href="https://beta.empiricalprecision.com/logbook/">Reloading Logbook</a></li>
+          <li><a href="https://beta.empiricalprecision.com/3dprints/">3D Print Studio</a></li>
+        </ul>
+
+        <p class="ep-about-start">
+          Models are estimates. Confirm trajectories on paper and verify load data against published manuals.
+          <a href="https://github.com/loathengine/loathengine.github.io/blob/main/README.md">User guide</a>.
+        </p>
+      </div>
+    </section>
+
+    <noscript>Empirical Precision requires JavaScript to run.</noscript>
+  </body>
+</html>
